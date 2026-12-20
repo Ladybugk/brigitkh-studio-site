@@ -6,6 +6,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 C = json.load(open(os.path.join(ROOT, 'tools/content.json'), encoding='utf-8'))
 IMG = json.load(open(os.path.join(ROOT, 'tools/images.json'), encoding='utf-8'))
 S = C['site']; P = C['projects']
+import hashlib
+CSSV = hashlib.md5(open(os.path.join(ROOT, 'assets/site.css'), 'rb').read()).hexdigest()[:8]
 YEAR = datetime.date.today().year
 e = html.escape
 # BASE lets the site be previewed under a sub-path (e.g. /brigitkh-studio-site); empty for the real domain.
@@ -49,7 +51,7 @@ def page(path, title, desc, body, og_image='/assets/img/home/01-1600.webp', cls=
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v={CSSV}">
 </head>
 <body class="{cls}">
 <a class="skip" href="#main">Skip to content</a>
