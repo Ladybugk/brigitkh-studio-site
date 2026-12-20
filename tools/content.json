@@ -1,0 +1,41 @@
+{
+ "site": {
+  "name": "Brigit.KH.Studio",
+  "url": "https://brigitkh.studio",
+  "email": "brigit@brigitkh.studio",
+  "instagram": "https://www.instagram.com/brigit.kh/",
+  "location": "San Francisco, California",
+  "tagline": "Art and design studio",
+  "intro": "Brand identity, packaging and print for businesses that treat their brand as an asset.",
+  "description": "Brigit.KH.Studio is the San Francisco art and design studio of creative director Brigit Kang: brand identity, packaging, print and web for wineries, music labels and independent businesses."
+ },
+ "projects": [
+  {"slug":"hi-no-tori-cabernet-rose","title":"Hi No Tori Cabernet Rosé","category":"Package design","cover":"01",
+   "client":"Kanpai Wines, Napa","services":"Packaging, Illustration","recognition":"MCC · noissue · Wine Country","link":"https://www.kanpai.wine",
+   "body":["Hi No Tori Cabernet Rosé, the first release of Kanpai Wines, was born from the October 2017 Northern California wildfires and was made for wildfire relief. The name Hi No Tori means “Bird of Fire” in Japanese. For every bottle sold, Kanpai Wines pledged to donate $20 toward 2017 California wildfire relief.",
+           "Inspired by the owners’ family heritage and their vision to support the Napa and Sonoma community, I illustrated the origami-inspired bird of fire for the front label. The origami crane is the Japanese symbol of hope and recovery, while the phoenix is reborn from the ashes.",
+           "The grape and floral pattern in the illustration was drawn with the vineyard’s landscape in mind, taking inspiration from traditional Japanese kimono motifs."]},
+  {"slug":"rastonea-media-group","title":"Rastōnea Media Group","category":"Brand & web","cover":"02",
+   "client":"Rastōnea Media Group","services":"Logo, Website","link":"https://www.rastonea.com","body":[]},
+  {"slug":"album-covers-rastonea-records","title":"Album Cover Art, Vol. 1","category":"Album art","cover":"03",
+   "client":"Rastōnea Records · Us The Duo","services":"Album cover art","link":"https://www.instagram.com/ustheduo/","body":[]},
+  {"slug":"album-cover-arts-two","title":"Album Cover Art, Vol. 2","category":"Album art","cover":"04",
+   "client":"Rastōnea Records · Us The Duo","services":"Album cover art","link":"https://www.instagram.com/ustheduo/","body":[]},
+  {"slug":"kanpai-wines","title":"Kanpai Wines","category":"Brand identity","cover":"05",
+   "client":"Kanpai Wines, LLC","services":"Brand identity","link":"https://www.kanpai.wine","body":[]},
+  {"slug":"ecommerce-fite","title":"FITE Luxury","category":"E-commerce","cover":"06",
+   "client":"FITE Luxury","services":"Shopify store","link":"https://www.fiteluxury.com","body":[]},
+  {"slug":"brand-toni","title":"Dr. Toni Varela","category":"Brand & web","cover":"07",
+   "client":"Dr. Toni Varela, Naturopathic Medicine","services":"Branding, Website design","link":"https://www.drtonivarela.com","body":[]},
+  {"slug":"event-tadaima-opening-party","title":"Tadaima Opening Party","category":"Event design","cover":"08",
+   "client":"Tadaima Vineyard","services":"Event design","body":[]},
+  {"slug":"brand-tadaima-vineyard","title":"Tadaima Vineyard","category":"Brand identity","cover":"09",
+   "client":"Tadaima Vineyard","services":"Corporate branding","body":[]},
+  {"slug":"b-j","title":"B & J Wedding","category":"Event brand","cover":"10",
+   "client":"B & J","services":"Wedding branding","body":[]},
+  {"slug":"print-thank-you-cards","title":"Thank-You Cards for Andrea","category":"Print","cover":"11",
+   "client":"Andrea","services":"Print design","body":[]},
+  {"slug":"stationery","title":"Brigit.KH.Studio Stationery","category":"Stationery","cover":"12",
+   "client":"Brigit.KH.Studio","services":"Stationery","body":[]}
+ ]
+}
