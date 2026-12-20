@@ -31,7 +31,7 @@ def page(path, title, desc, body, og_image='/assets/img/home/01-1600.webp', cls=
     full = f'{title} — {S["name"]}' if title else f'{S["name"]} — {S["tagline"]}, {S["location"]}'
     url = S['url'] + path
     nav = ''.join(f'<a href="{h}"{" aria-current=\"page\"" if path==h else ""}>{t}</a>' for h,t in
-                  [('/', 'Work'), ('/about/', 'About'), ('/free-guidebook/', 'Free guidebook'), ('/contact/', 'Contact')])
+                  [('/', 'Work'), ('/about/', 'About'), ('/contact/', 'Contact')])
     doc = f'''<!doctype html>
 <html lang="en">
 <head>
@@ -134,28 +134,6 @@ about = f'''<section class="text-page">
 </section>'''
 page('/about/', 'About', 'Brigit Kang is a creative director and designer with seven years of Silicon Valley UI/UX experience, now running Brigit.KH.Studio in San Francisco.', about)
 
-# Guidebook
-guide = f'''<section class="split">
-  <div class="split-media">{media("free-guidebook", "01", "Cover of the free guidebook How to Design a Brand That Takes Your Business to the Next Level", sizes="(min-width: 900px) 50vw, 100vw", eager=True)}</div>
-  <div class="split-text">
-    <p class="tag">Free guidebook</p>
-    <h1>How to design a brand that takes your business to the next level</h1>
-    <div class="prose">
-      <p>A 22-page digital design guide with practical, straightforward tips you can use today to start building the brand you’re envisioning.</p>
-      <ul>
-        <li>Four building blocks of design for a successful online brand</li>
-        <li>Step-by-step practices to apply those principles to your project</li>
-        <li>Examples of well-crafted brands and how they use those principles</li>
-        <li>Resources for building a brand from scratch</li>
-      </ul>
-      <p><a class="button" href="mailto:{S["email"]}?subject=Free%20guidebook">Email me for the guidebook</a></p>
-    </div>
-    <blockquote><p>“Brigit’s guide was SO helpful. I realized how I could use design to better resonate with my ideal clients. She rocks! Get the guide. It’s free.”</p><footer>Majo Molfino, Women’s Creative Leadership Coach</footer></blockquote>
-    <blockquote><p>“Just wanted to send a quick thank you note that I love your free guide, thank you so much for sharing so many useful design tips. So glad I subscribed.”</p><footer>Annie L.</footer></blockquote>
-  </div>
-</section>'''
-page('/free-guidebook/', 'Free guidebook', 'A free 22-page guide to designing a brand that takes your business to the next level.', guide)
-
 # Contact
 contact = f'''<section class="text-page">
   <p class="tag">Contact</p>
@@ -176,7 +154,7 @@ page('/projects/', '', S['description'], home)
 page('/404.html', 'Page not found', 'Page not found.', '<section class="text-page"><p class="tag">404</p><h1>That page has moved.</h1><p><a class="button" href="/">See the work</a></p></section>')
 
 # sitemap + robots
-urls = ['/', '/about/', '/free-guidebook/', '/contact/'] + [f'/{p["slug"]}/' for p in P]
+urls = ['/', '/about/', '/contact/'] + [f'/{p["slug"]}/' for p in P]
 open(os.path.join(ROOT, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{S["url"]}{u}</loc></url>\n' for u in urls) + '</urlset>\n')
 open(os.path.join(ROOT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {S["url"]}/sitemap.xml\n')
 print('built', len(urls), 'pages')
